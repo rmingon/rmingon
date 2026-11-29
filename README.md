@@ -1,34 +1,38 @@
-## Hi there 👋, my name is Ronan Mingon
+## Hi 👋, I'm Ronan Mingon
 
-[![youtube channel link](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RonanMINGON/videos?app=desktop)
-[![discord server link](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/WkRs3dwa)
-[![linkedin profile link](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ronan-mingon-71450464/)
-[![linkedin profile link](https://img.shields.io/badge/NPMJS-000000?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~rmingon)
-[![thingiverse profile link](https://img.shields.io/badge/thingiverse-196ef0?style=for-the-badge&logo=thingiverse&logoColor=white)](https://www.thingiverse.com/rmingon/designs)
+**Full-stack hardware engineer** — from PCB design to firmware to deployed SaaS.
+Hardware, automation & full-stack lead at **[MonCasierFrais](https://moncasierfrais.fr)** (connected refrigerated lockers), and freelance under **EDEV-CONNECT**. Based in France 🇫🇷.
 
-## 🙋‍♂️ About me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%F0%9F%A4%96-ronan-mingon-71450464/)
+[![Malt](https://img.shields.io/badge/Malt-FC5757?style=for-the-badge)](https://www.malt.fr/profile/ronanmingon)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RonanMINGON)
+[![Thingiverse](https://img.shields.io/badge/Thingiverse-196EF0?style=for-the-badge&logo=thingiverse&logoColor=white)](https://www.thingiverse.com/rmingon/designs)
+[![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~rmingon)
 
-![profile view count](https://komarev.com/ghpvc/?username=rmingon)
+## 🛠️ What I do
 
-I'm from France 🇫🇷, currently living in the UTC+2 time zone 🌍. I'm passionate about Node.js, TypeScript, open-source projects, electronics, and crafting testable software 💻. When I'm not debugging or building innovative solutions, you can find me immersed in Cyberpunk, gaming, lifting weights 🏋️, or enjoying quality time with my wonderful wife, Cindy ❤️.
+- **Hardware** — custom PCBs in KiCad around ESP32-S3, STM32 and CH32V, from prototype to production runs (JLCPCB/LCSC)
+- **Firmware** — ESP-IDF, FreeRTOS, bare-metal STM32; RS485, CAN, 1-Wire, I²C, MQTT, LoRa; Kalman/EKF filtering, UWB positioning
+- **Software** — Node.js, NestJS, TypeScript, Vue, React, MongoDB, GraphQL, Docker, Azure, CI/CD
 
-[![rmingon's GitHub | Stats](https://stats.quira.sh/rmingon/github?theme=dark)](https://quira.sh?utm_source=widgets&utm_campaign=rmingon)
+10+ years building products end to end: at MonCasierFrais I own the whole stack, from the locker controller boards to the customer-facing apps.
 
-## 🌱 I’m currently learning
+## 🚀 Featured open hardware
 
-[![<img src="https://www.rust-lang.org/static/images/rust-logo-blk.svg" alt="rust icon" height="100px">](https://www.rust-lang.org/static/images/rust-logo-blk.svg)](https://www.rust-lang.org/)
+[<img src="assets/plane.png" alt="Falcon-Edge" height="100px">](https://github.com/rmingon/Falcon-Edge)
+[<img src="assets/drone.png" alt="drone-uwb" height="100px">](https://github.com/rmingon/drone-uwb)
 
-## 🔭 I'm currently working on
+- **[Cogless](https://github.com/rmingon/Cogless)** — single-chip FOC brushless ESC on the CH32M007 RISC-V MCU, 45×40 mm
+- **[Falcon-Edge](https://github.com/rmingon/Falcon-Edge)** — 3D-printable flying wing with a custom ESP32 flight computer
+- **[drone-uwb](https://github.com/rmingon/drone-uwb)** — drone with automatic indoor positioning over UWB
+- **[PickOMatic](https://github.com/rmingon/PickOMatic)** — plug-in motion controller for DIY pick-and-place machines
+- **[risc-cluster](https://github.com/rmingon/risc-cluster)** — distributed computing cluster of CH32V RISC-V MCUs over Ethernet
+- **[rs485-spy-injector](https://github.com/rmingon/rs485-spy-injector)** — open hardware tool to monitor, log and test RS-485 networks
 
-[<img src="assets/drone.png" alt="" height="100px">](https://github.com/rmingon/drone-uwb)
+## 🌱 Currently learning
 
-[<img src="assets/plane.png" alt="" height="100px">](https://github.com/rmingon/plane)
+Rust 🦀
 
-## 💸 How to support me
+## 📫 Get in touch
 
-[<img src="assets/bitcoin.png" alt="bitcoin address" width="180px">](https://www.blockchain.com/btc/address/3MYrebm6Y8S2GGEwApUzbWKZjkXRkhhjEN)
-
-## 📫 How to reach me
-
-[<img src="assets/envelope.png" height="50px">](mailto:rmingondev@gmail.com)
-[<img src="assets/discord.png" height="50px">](https://discord.gg/swgk5KnYTc)
+Hardware or IoT project in mind? → [rmingondev@gmail.com](mailto:rmingondev@gmail.com) · [Discord](https://discord.gg/swgk5KnYTc)
