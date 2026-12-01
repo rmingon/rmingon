@@ -6,11 +6,11 @@ I design boards in KiCad, write the firmware that runs on them and build the sof
 Hardware & full-stack lead at **[MonCasierFrais](https://moncasierfrais.fr)** (connected refrigerated lockers) and freelance under **EDEV-CONNECT**. Based near Lyon, France 🇫🇷.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%F0%9F%A4%96-ronan-mingon-71450464/)
-[![Hackaday.io](https://img.shields.io/badge/Hackaday.io-1A1A1A?style=for-the-badge&logo=hackaday&logoColor=white)](https://hackaday.io/project/204470-megapick-atmega2560-brain-makes-diy-pickandplace)
+[![Hackaday.io](https://img.shields.io/badge/Hackaday.io-1A1A1A?style=for-the-badge&logo=hackaday&logoColor=white)](https://hackaday.io/hacker/1631230)
+[![Hackster](https://img.shields.io/badge/Hackster.io-2E9FE6?style=for-the-badge)](https://www.hackster.io/ronanmingon69550)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RonanMINGON)
 [![Malt](https://img.shields.io/badge/Malt-FC5757?style=for-the-badge)](https://www.malt.fr/profile/ronanmingon)
 [![Thingiverse](https://img.shields.io/badge/Thingiverse-196EF0?style=for-the-badge&logo=thingiverse&logoColor=white)](https://www.thingiverse.com/rmingon/designs)
-[![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~rmingon)
 
 ## 🚀 Featured open hardware
 
@@ -52,6 +52,8 @@ Hardware & full-stack lead at **[MonCasierFrais](https://moncasierfrais.fr)** (c
     </td>
   </tr>
 </table>
+
+📝 Write-ups on Hackster: [Cogless](https://www.hackster.io/ronanmingon69550/cogless-a-single-chip-open-source-brushless-esc-80a5ec) · [EchoGuard-8](https://www.hackster.io/ronanmingon69550/echoguard-8-eight-gnss-receivers-one-trusted-position-db5935) · [drone-uwb](https://www.hackster.io/ronanmingon69550/drone-uwb-indoor-drone-positioning-to-10-cm-without-gps-bf5f72)
 
 ## 🛠️ What I do
 
