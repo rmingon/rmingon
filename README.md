@@ -19,7 +19,7 @@ Hardware & full-stack lead at **[MonCasierFrais](https://moncasierfrais.fr)** (c
     <td width="50%" valign="top">
       <a href="https://github.com/rmingon/Cogless"><img src="https://raw.githubusercontent.com/rmingon/Cogless/main/3d.png" alt="Cogless" width="100%"></a>
       <b><a href="https://github.com/rmingon/Cogless">Cogless</a></b><br>
-      Single-chip brushless ESC on the WCH CH32M007 (RISC-V + integrated 48 V gate driver). Sensorless control, motor auto-tuning, hardware over-current break, experimental FOC.
+      Single-chip brushless ESC on the WCH CH32M007 (RISC-V + integrated 48 V gate driver). Sensorless control, motor auto-tuning, hardware over-current break, experimental FOC. 🛒 <a href="https://www.tindie.com/products/rmingon/cogless-single-chip-open-source-brushless-esc/">Available on Tindie</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/rmingon/EchoGuard-8"><img src="https://raw.githubusercontent.com/rmingon/EchoGuard-8/main/3d.png" alt="EchoGuard-8" width="100%"></a>
