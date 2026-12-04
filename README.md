@@ -33,7 +33,7 @@ Cogless and EchoGuard-8 are [certified open source hardware](https://certificati
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/rmingon/drone-uwb"><img src="assets/drone.png" alt="drone-uwb" width="100%"></a>
+      <a href="https://github.com/rmingon/drone-uwb"><img src="assets/drone-uwb.jpg" alt="drone-uwb quadcopter on its 2S board" width="100%"></a>
       <b><a href="https://github.com/rmingon/drone-uwb">drone-uwb</a></b><br>
       A quadcopter that locates itself to ~10 cm indoors without GPS: ESP32 + DW1000 time-of-flight ranging, self-surveying anchors, 3D web interface.
     </td>
