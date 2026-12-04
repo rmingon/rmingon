@@ -14,17 +14,21 @@ Hardware & full-stack lead at **[MonCasierFrais](https://moncasierfrais.fr)** (c
 
 ## 🚀 Featured open hardware
 
+Cogless and EchoGuard-8 are [certified open source hardware](https://certification.oshwa.org/list.html) by the Open Source Hardware Association (OSHWA).
+
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/rmingon/Cogless"><img src="https://raw.githubusercontent.com/rmingon/Cogless/main/3d.png" alt="Cogless" width="100%"></a>
       <b><a href="https://github.com/rmingon/Cogless">Cogless</a></b><br>
       Single-chip brushless ESC on the WCH CH32M007 (RISC-V + integrated 48 V gate driver). Sensorless control, motor auto-tuning, hardware over-current break, experimental FOC. 🛒 <a href="https://www.tindie.com/products/rmingon/cogless-single-chip-open-source-brushless-esc/">Available on Tindie</a>
+      <br><a href="https://certification.oshwa.org/fr000033.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rmingon/Cogless/main/docs/oshwa-certification-FR000033-white.svg"><img src="https://raw.githubusercontent.com/rmingon/Cogless/main/docs/oshwa-certification-FR000033.svg" alt="Certified open source hardware, OSHWA UID FR000033" height="28"></picture></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/rmingon/EchoGuard-8"><img src="https://raw.githubusercontent.com/rmingon/EchoGuard-8/main/3d.png" alt="EchoGuard-8" width="100%"></a>
       <b><a href="https://github.com/rmingon/EchoGuard-8">EchoGuard-8</a></b><br>
       Eight GNSS receivers on one board, cross-checked every epoch on an STM32 + FreeRTOS. Outlier rejection, per-receiver health and an interference flag over SPI.
+      <br><a href="https://certification.oshwa.org/fr000034.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rmingon/EchoGuard-8/main/docs/oshwa-certification-FR000034-white.svg"><img src="https://raw.githubusercontent.com/rmingon/EchoGuard-8/main/docs/oshwa-certification-FR000034.svg" alt="Certified open source hardware, OSHWA UID FR000034" height="28"></picture></a>
     </td>
   </tr>
   <tr>
