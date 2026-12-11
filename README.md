@@ -11,6 +11,7 @@ Hardware & full-stack lead at **[MonCasierFrais](https://moncasierfrais.fr)** (c
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RonanMINGON)
 [![Malt](https://img.shields.io/badge/Malt-FC5757?style=for-the-badge)](https://www.malt.fr/profile/ronanmingon)
 [![Thingiverse](https://img.shields.io/badge/Thingiverse-196EF0?style=for-the-badge&logo=thingiverse&logoColor=white)](https://www.thingiverse.com/rmingon/designs)
+[![MakerWorld](https://img.shields.io/badge/MakerWorld-00AE42?style=for-the-badge&logo=bambulab&logoColor=white)](https://makerworld.com/en/@bigfoot69100)
 
 ## 🚀 Featured open hardware
 
