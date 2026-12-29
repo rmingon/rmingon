@@ -64,7 +64,7 @@ Cogless and EchoGuard-8 are [certified open source hardware](https://certificati
 
 ## 🤝 Open source beyond my own repos
 
-- **[Ziegler](https://github.com/rmingon/Ziegler)**, my PID auto-tuning library in plain C, is listed in the [Arduino Library Registry](https://github.com/arduino/library-registry)
+- **[Ziegler](https://github.com/rmingon/Ziegler)**, PID auto-tuning in plain C, and **[EchoGuard8](https://github.com/rmingon/EchoGuard8-Library)**, the driver for my GNSS board: both listed in the [Arduino Library Registry](https://github.com/arduino/library-registry)
 - **[AM32](https://github.com/am32-firmware/AM32)**: pull request open on the open source ESC firmware, which I ported to the CH32M007
 - **[grblHAL](https://github.com/rmingon/grblHAL-CH32V31x)**: driver for the CH32V31x RISC-V family, in progress
 
