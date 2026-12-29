@@ -1,7 +1,7 @@
 ## Hi 👋, I'm Ronan Mingon
 
 **Embedded & hardware engineer** — PCB → firmware → cloud.
-I design boards in KiCad, write the firmware that runs on them and build the software around them. Lately: drones, UWB positioning, GNSS integrity and brushless motor control on RISC-V.
+I take a product from schematic to shipped: boards in KiCad, the firmware that runs on them and the software around them. Lately: drones, UWB positioning, GNSS integrity and brushless motor control on RISC-V.
 
 Hardware & full-stack lead at **[MonCasierFrais](https://moncasierfrais.fr)** (connected refrigerated lockers) and freelance under **EDEV-CONNECT**. Based near Lyon, France 🇫🇷.
 
@@ -22,7 +22,7 @@ Cogless and EchoGuard-8 are [certified open source hardware](https://certificati
     <td width="50%" valign="top">
       <a href="https://github.com/rmingon/Cogless"><img src="https://raw.githubusercontent.com/rmingon/Cogless/main/photo.jpg" alt="Cogless" width="100%"></a>
       <b><a href="https://github.com/rmingon/Cogless">Cogless</a></b><br>
-      Single-chip brushless ESC on the WCH CH32M007 (RISC-V + integrated 48 V gate driver). Sensorless control, motor auto-tuning, hardware over-current break, experimental FOC. 🛒 <a href="https://www.tindie.com/products/rmingon/cogless-single-chip-open-source-brushless-esc/">Available on Tindie</a>
+      A complete brushless ESC with a single IC: the WCH CH32M007, RISC-V core and 48 V gate driver on one die. Sensorless control, motor auto-tuning, hardware over-current break, and three firmwares: six-step, FOC and an AM32 port. 🛒 <a href="https://www.tindie.com/products/rmingon/cogless-single-chip-open-source-brushless-esc/">Available on Tindie</a>
       <br><a href="https://certification.oshwa.org/fr000033.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rmingon/Cogless/main/docs/oshwa-certification-FR000033-white.svg"><img src="https://raw.githubusercontent.com/rmingon/Cogless/main/docs/oshwa-certification-FR000033.svg" alt="Certified open source hardware, OSHWA UID FR000033" height="28"></picture></a>
     </td>
     <td width="50%" valign="top">
@@ -36,12 +36,12 @@ Cogless and EchoGuard-8 are [certified open source hardware](https://certificati
     <td width="50%" valign="top">
       <a href="https://github.com/rmingon/drone-uwb"><img src="assets/drone-uwb.jpg" alt="drone-uwb quadcopter on its 2S board" width="100%"></a>
       <b><a href="https://github.com/rmingon/drone-uwb">drone-uwb</a></b><br>
-      A quadcopter that locates itself to ~10 cm indoors without GPS: ESP32 + DW1000 time-of-flight ranging, self-surveying anchors, 3D web interface.
+      A quadcopter that holds its place indoors without GPS, from UWB anchors that survey themselves. First held hops stayed within 16 cm for 3 s, against more than 60 cm without. ESP32 + DW1000, 3D web interface.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/rmingon/Falcon-Edge"><img src="https://raw.githubusercontent.com/rmingon/Falcon-Edge/main/light.png" alt="Falcon-Edge" width="100%"></a>
-      <b><a href="https://github.com/rmingon/Falcon-Edge">Falcon-Edge</a></b><br>
-      3D-printable flying wing with a custom ESP32 flight computer: IMU, baro, GNSS, LoRa telemetry. 400 g airframe.
+      <a href="https://github.com/rmingon/risc-cluster"><img src="https://raw.githubusercontent.com/rmingon/risc-cluster/main/3d.png" alt="risc-cluster" width="100%"></a>
+      <b><a href="https://github.com/rmingon/risc-cluster">risc-cluster</a></b><br>
+      A computing cluster on one board, designed for 25 RISC-V microcontrollers: an Ethernet master hands out work to up to 24 workers. The demo renders the Mandelbrot set live in your browser.
     </td>
   </tr>
   <tr>
@@ -51,14 +51,22 @@ Cogless and EchoGuard-8 are [certified open source hardware](https://certificati
       Pick-and-place motion controller on a CH32V317 RISC-V with native Ethernet, 7 stepper channels, and a <a href="https://github.com/rmingon/grblHAL-CH32V31x">grblHAL port</a> in progress.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/rmingon/i2c-over-rj45"><img src="https://raw.githubusercontent.com/rmingon/i2c-over-rj45/main/3d.png" alt="i2c-over-rj45" width="100%"></a>
-      <b><a href="https://github.com/rmingon/i2c-over-rj45">i2c-over-rj45</a></b><br>
-      Differential I2C extender on the PCA9615: a transparent I2C bus over Cat5e, tested to 100 m.
+      <a href="https://github.com/rmingon/Falcon-Edge"><img src="https://raw.githubusercontent.com/rmingon/Falcon-Edge/main/light.png" alt="Falcon-Edge" width="100%"></a>
+      <b><a href="https://github.com/rmingon/Falcon-Edge">Falcon-Edge</a></b><br>
+      A 400 g flying wing designed around its own ESP32 flight computer: IMU, barometer, GNSS, LoRa telemetry, and a FreeRTOS firmware with elevon mixing.
     </td>
   </tr>
 </table>
 
+**More boards and tools:** [i2c-over-rj45](https://github.com/rmingon/i2c-over-rj45), I²C over 100 m of Cat5e · [WireNode](https://github.com/rmingon/WireNode), wired I/O for Home Assistant · [LensNode](https://github.com/rmingon/LensNode), a camera for pick-and-place machines · [luks-hwid](https://github.com/rmingon/luks-hwid), LUKS unlocking from a hardware fingerprint, in Rust
+
 📝 Write-ups on Hackster: [Cogless](https://www.hackster.io/ronanmingon69550/cogless-a-single-chip-open-source-brushless-esc-80a5ec) · [EchoGuard-8](https://www.hackster.io/ronanmingon69550/echoguard-8-eight-gnss-receivers-one-trusted-position-db5935) · [drone-uwb](https://www.hackster.io/ronanmingon69550/drone-uwb-indoor-drone-positioning-to-10-cm-without-gps-bf5f72)
+
+## 🤝 Open source beyond my own repos
+
+- **[Ziegler](https://github.com/rmingon/Ziegler)**, my PID auto-tuning library in plain C, is listed in the [Arduino Library Registry](https://github.com/arduino/library-registry)
+- **[AM32](https://github.com/am32-firmware/AM32)**: pull request open on the open source ESC firmware, which I ported to the CH32M007
+- **[grblHAL](https://github.com/rmingon/grblHAL-CH32V31x)**: driver for the CH32V31x RISC-V family, in progress
 
 ## 🛠️ What I do
 
@@ -67,10 +75,6 @@ Cogless and EchoGuard-8 are [certified open source hardware](https://certificati
 - **Software** — Node.js, NestJS, TypeScript, Vue, React, MongoDB, GraphQL, Docker, Azure, CI/CD
 
 10+ years building products end to end: at MonCasierFrais I own the whole stack, from the locker controller boards to the customer-facing apps.
-
-## 🌱 Currently learning
-
-Rust 🦀 · field-oriented control
 
 ## 📫 Get in touch
 
